@@ -1,7 +1,7 @@
 # Klense Privacy Policy
 
 **Effective date:** July 11, 2026
-**Last updated:** August 19, 2026
+**Last updated:** December 24, 2026
 
 Klense is a personal hygiene system for iOS, operated by Cole Thapanawat, sole proprietor ("Klense," "we," "us"). This policy explains what information the Klense app collects, how it is used, who processes it, and the controls you have over it.
 
@@ -77,13 +77,13 @@ Both are keyed to a **one-way SHA-256 hash of your account ID** — a pseudonym 
 
 ### 2.7 What we do not collect
 
-Klense requests **no** access to your camera, photos, microphone, location, contacts, motion data, or Apple Health. The app contains no advertising SDKs, does not access the advertising identifier (IDFA), and does not track you across other companies' apps or websites. Notifications are generated locally on your device; we operate no push-notification server.
+From version 2.0, Klense asks for your camera so you can photograph a product's label (Section 4). It is used for nothing else. If you choose a photo from your library instead, the app receives only the photo you pick. Klense requests **no** access to your microphone, location, contacts, motion data, or Apple Health. The app contains no advertising SDKs, does not access the advertising identifier (IDFA), and does not track you across other companies' apps or websites. Notifications are generated locally on your device; we operate no push-notification server.
 
 Like any online service, the servers listed in Section 5 technically observe your device's IP address when the app connects; we do not use IP addresses to identify or profile you.
 
 ## 3. Where your data lives
 
-All reads happen from a local database on your device. Sections 2.1–2.4 sync, except where a section says otherwise, to your private account in our cloud backend (Supabase, hosted in the United States — AWS US East, North Virginia) so your data restores if you reinstall or switch devices. Access is enforced per-account with row-level security: your data is readable and writable only by your authenticated account. Data stored only on your device and never synced: AI chat history, your AI data-sharing consent choice, your notification preferences, your weekly check-in answers and history, and your streak and night-sky progress display.
+All reads happen from a local database on your device. Sections 2.1–2.4 sync, except where a section says otherwise, to your private account in our cloud backend (Supabase, hosted in the United States — AWS US East, North Virginia) so your data restores if you reinstall or switch devices. Access is enforced per-account with row-level security: your data is readable and writable only by your authenticated account. Data stored only on your device and never synced: AI chat history, your AI data-sharing consent choice, your notification preferences, your weekly check-in answers and history, the products you add, and your streak and night-sky progress display.
 
 ## 4. The AI coach and Google Gemini
 
@@ -97,6 +97,8 @@ When you send a message, the app transmits the following through our backend to 
 
 Equally important, what is **not** sent to Google: your name, email address, account ID, device identifiers, subscription details (including the signed subscription record in Section 2.4), or completion timestamps. Google receives the content above with no identifier linking it to you as a person. Klense does not store your messages or the AI's replies on its servers — only the daily usage counters in Section 2.3. Google processes this data as our service provider to generate the response, subject to [Google's Gemini API terms](https://ai.google.dev/gemini-api/terms); Klense does not permit its use for advertising.
 
+**Product photos (version 2.0 and later).** Klense Premium can check a product from photos you take or choose of its front and its ingredients. The photos go through our backend to Google's Gemini API, which reads the label for us. Before your first photo the app explains this, and nothing is sent until you continue. We do not keep the photos, on your device or on our servers. Location and other details stored inside a photo are removed before it leaves your device, and nothing else about you is sent to Google with it. Whether a product suits you is worked out on your device. Google may keep what it receives for a limited time to check for misuse, under the same terms.
+
 The AI coach is an automated assistant, not a human, and its guidance is educational — not medical advice. You can report any objectionable AI response by touch-and-holding the reply and choosing **Report**.
 
 ## 5. Service providers
@@ -106,7 +108,7 @@ We share personal information only with the service providers below, only so the
 | Provider | Role | Data processed |
 |---|---|---|
 | **Supabase** | Backend: authentication, database, sync, serverless functions | Email, account ID, and the synced data in Sections 2.1–2.4 |
-| **Google (Gemini API)** | Generates AI coach replies | The per-message content in Section 4, with no account identifiers; only after your explicit consent |
+| **Google (Gemini API)** | Generates AI coach replies and reads product labels | The per-message content and product photos in Section 4, with no account identifiers; only after your explicit consent |
 | **Apple** | Payments, subscriptions, sign-in | Handled under Apple's own terms; Apple does not give us your payment details |
 | **Superwall** | Hosts and configures the paywall; runs paywall experiments | Your subscription status and the outcome of each purchase or restore, keyed to an identifier Superwall generates for your device — we never send it your email, name, or account ID |
 | **Mixpanel** | Usage analytics (US-hosted) | Pseudonymous usage events (Section 2.6) keyed to a hashed account ID |
@@ -138,7 +140,7 @@ Built into the app, no support ticket required:
 - **Export your data** — Settings → **Export My Data** produces a JSON file of your profile, tasks, completion history, assessment answers, and subscription history, delivered via the iOS share sheet.
 - **Delete your account** — Settings → **Delete Account** permanently deletes your account and all synced data from our servers, immediately and irreversibly, and wipes the app's local data. (Cancel your subscription separately in Settings → Apple Account → Subscriptions — deleting your account does not cancel Apple billing.)
 - **Correct your data** — edit your profile and routine at any time in the app.
-- **AI consent** — the coach sends nothing to Google until you agree; declining leaves the rest of the app fully usable.
+- **AI consent** — the coach and product photo checks each ask first, and send nothing to Google until you agree; declining leaves the rest of the app fully usable.
 - **Notifications** — controlled entirely by you in iOS Settings and in-app preferences.
 
 Depending on where you live (e.g. the EEA/UK under GDPR, or California under the CCPA/CPRA), you may also have rights to access, correct, delete, port, or restrict processing of your personal information, to withdraw consent, to opt out of "sale"/"sharing" (we do neither), and to complain to your data-protection authority. To exercise any right, use the in-app tools above or email **klensebusiness@gmail.com**.  We will not discriminate against you for exercising your rights.
