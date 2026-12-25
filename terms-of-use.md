@@ -1,19 +1,21 @@
 # Klense Terms of Use
 
 **Effective date:** July 11, 2026
-**Last updated:** August 19, 2026
+**Last updated:** December 24, 2026
 
 These Terms of Use (the "Terms") are a legal agreement between you and Cole Thapanawat, sole proprietor ("Klense," "we," "us") governing your use of the Klense iOS application and related services (the "App"). By creating an account, subscribing, or using the App, you agree to these Terms and to our [Privacy Policy](https://cat391.github.io/klense-legal/privacy.html). If you do not agree, do not use the App.
 
 ## 1. What Klense is — and is not
 
-Klense is a personal hygiene system: it builds a personalized routine of hygiene tasks, tracks your completion of them, computes an on-device hygiene score, and offers an AI assistant that can suggest adjustments to your routine (a Klense Premium feature — Section 5).
+Klense is a personal hygiene system: it builds a personalized routine of hygiene tasks, tracks your completion of them, shows how your routine is adding up toward your goals, and can recommend and check the products you use (Klense Premium features, Section 5).
 
-**Klense is not a medical service.** Its content and the AI assistant's guidance are educational and general-wellness in nature. They are not medical advice, diagnosis, or treatment, and are not a substitute for the advice of a physician, dermatologist, dentist, or other qualified professional. Never disregard or delay professional advice because of something in the App. If you have a medical condition or concern — including persistent skin, scalp, or dental issues — consult a professional.
+These Terms cover every version of the App. The AI coach, hygiene score, and weekly check-in are only in versions before 1.8. Product recommendations and product checks are only in version 1.8 and later. If you have an older version, updating replaces the first set with the second.
+
+**Klense is not a medical service.** Its content, product recommendations, product checks, and AI output are educational and general-wellness in nature. They are not medical advice, diagnosis, or treatment, and are not a substitute for the advice of a physician, dermatologist, dentist, or other qualified professional. Never disregard or delay professional advice because of something in the App. If you have a medical condition or concern — including persistent skin, scalp, or dental issues — consult a professional.
 
 ## 2. Eligibility
 
-You must be at least **13 years old** to use the App. If you are under the age of majority where you live, you may use the App only with the involvement and consent of a parent or legal guardian who agrees to these Terms on your behalf. By using the App you represent that you meet these requirements.
+You must be at least **13 years old** to use the App. You must be at least **18 years old** to check a product with photos (version 1.8 and later). If you are under the age of majority where you live, you may use the App only with the involvement and consent of a parent or legal guardian who agrees to these Terms on your behalf. By using the App you represent that you meet these requirements.
 
 ## 3. Your account
 
@@ -23,11 +25,11 @@ You need an account (Sign in with Apple or Google sign-in) to use the App. You a
 
 Subject to these Terms, we grant you a personal, limited, revocable, **non-transferable** license to use the App on any Apple-branded device that you own or control, as permitted by the Usage Rules in the Apple Media Services Terms and Conditions (except that the App may be accessed and used by other accounts associated with you via Family Sharing or volume purchasing, where applicable). This license is for your personal, non-commercial use. We reserve all rights not expressly granted.
 
-You may not: copy, modify, distribute, sell, rent, or sublicense the App; reverse engineer or attempt to extract its source code except as permitted by law; circumvent usage limits, free-tier feature limits, subscription entitlement, or security measures; use the App to build a competing product; or use automated systems to access the App or its AI assistant.
+You may not: copy, modify, distribute, sell, rent, or sublicense the App; reverse engineer or attempt to extract its source code except as permitted by law; circumvent usage limits, free-tier feature limits, subscription entitlement, or security measures; use the App to build a competing product; or use automated systems to access the App or its AI features.
 
 ## 5. Subscription — Klense Premium
 
-**Klense is free to use.** The free tier is the complete hygiene product: the personalized routine and schedule built for you during onboarding, every "How To" guide and "Why This Matters" rationale for the tasks on your schedule, task timers and completion tracking, your hygiene score and streak, your daily reminders, up to **3 custom tasks**, profile editing, data export, and sync across your devices. You can also browse the entire curated task library for free; adding a new task from it to your schedule is a Premium feature (Section 5.1). No payment is required and the free tier is not time-limited — you may use the App indefinitely without subscribing.
+**Klense is free to use.** The free tier is the complete hygiene product: the personalized routine and schedule built for you during onboarding, every "How To" guide and "Why This Matters" rationale for the tasks on your schedule, task timers and completion tracking, your progress toward your goals and your streak, your daily reminders, up to **3 custom tasks**, profile editing, data export, and sync across your devices. You can also browse the entire curated task library for free; adding a new task from it to your schedule is a Premium feature (Section 5.1). Versions before 1.8 show a hygiene score in place of progress toward your goals. No payment is required and the free tier is not time-limited — you may use the App indefinitely without subscribing.
 
 **Klense Premium** is an optional auto-renewing subscription that unlocks the additional features listed in Section 5.1.
 
@@ -40,12 +42,15 @@ You may not: copy, modify, distribute, sell, rent, or sublicense the App; revers
 
 Prices are in U.S. dollars and may vary by country; the price shown in the App at the time of purchase is the price you will be charged. There is currently no free trial or introductory offer.
 
-Klense Premium currently unlocks:
+In version 1.8 and later, Klense Premium unlocks:
 
-- the **AI assistant**, subject to the fair-use limits in Section 6.3;
+- **product recommendations** for the tasks on your schedule, and keeping track of the products you use;
+- **product checks**, which read a product's label from your photos and tell you whether it suits your answers, subject to the fair-use limits in Section 6.4;
 - **adding tasks from the curated library** to your schedule (browsing the library is free);
-- **Dashboard insights** — the activity heatmap, the weekly check-in report and its Sunday reminder, and the analytics features we add alongside them; and
+- **your stats** on the Dashboard, such as how much of your routine you complete, your best days, and the habits you miss most; and
 - **unlimited custom tasks**, lifting the free tier's 3-task limit.
+
+In versions before 1.8, Klense Premium unlocks the AI coach, the activity heatmap, and the weekly check-in in place of the product features and stats above.
 
 We may add features to Klense Premium over time, and we may change what each tier includes; material changes are handled under Section 10. If we change the price of an existing subscription, Apple will seek your consent before any increase takes effect, in accordance with Apple's rules — otherwise your subscription will not renew at the new price.
 
@@ -67,25 +72,31 @@ The App offers an upgrade option from monthly to annual, which opens Apple's sub
 
 If your subscription ends — because you cancelled, it lapsed, or a renewal failed — **you are not locked out of the App**. Your account simply returns to the free tier, and your data (profile, routine, completion history, and custom tasks) is preserved. Tasks you already created or added from the curated library stay on your schedule and remain editable even if you hold more than the free-tier limit; a lapse limits only what you can add next, and never removes, hides, or locks anything you already have. Premium features become available again as soon as you resubscribe or restore a purchase.
 
-## 6. The AI assistant
+## 6. AI features and product guidance
 
-The AI assistant is a Klense Premium feature and requires an active subscription. Before each request is processed, your entitlement is verified against the Apple-signed record of your subscription; requests without an active subscription are declined.
+Product checks (version 1.8 and later) and the AI coach (versions before 1.8) use AI. Both are Klense Premium features and require an active subscription. Before each request is processed, your entitlement is verified against the Apple-signed record of your subscription; requests without an active subscription are declined.
 
-### 6.1 It is an AI
+### 6.1 AI can be wrong
 
-The Klense assistant is an automated AI system (powered by Google Gemini), not a human. **It may make mistakes, and its output may be inaccurate or incomplete.** Use your own judgment before acting on its suggestions; every proposed routine change requires your explicit approval in the App before it takes effect. Section 1's medical disclaimer applies fully to AI output.
+These features use an automated AI system (Google Gemini), not a human. **It may make mistakes, and its output may be inaccurate or incomplete.** In a product check, the AI only reads the label. The App then compares the ingredients with your answers using rules we wrote. A misread or incomplete label can give you a wrong result, so check the label yourself before you rely on it. The AI coach may suggest changes to your routine, and each one requires your explicit approval in the App before it takes effect. Section 1's medical disclaimer applies fully to both.
 
-### 6.2 Data sharing consent
+### 6.2 Product recommendations and checks
 
-Before your first message is sent, the App discloses what will be shared with Google (your message, your hygiene profile, and your routine) and requires your explicit consent. Details are in our Privacy Policy. Your chat history stays on your device.
+Recommendations and checks are general guidance based on the answers you gave. **They do not check for allergies**, do not cover prescription products, and do not promise that a product is safe for you, will work, or is still made the same way or sold. Always read the label and follow the maker's directions. Stop using anything that irritates you, and ask a professional if you have an allergy, a sensitivity, or a condition, or if you use a prescription product.
 
-### 6.3 Fair use and moderation
+Klense does not make or sell these products, and is not affiliated with or endorsed by their brands. Brand names, product names, and product images belong to their owners and are shown only to identify the products.
 
-AI usage is subject to fair-use limits (currently 3 conversations per day, plus daily request ceilings and a monthly usage ceiling on each account that prevent abuse; limits may change). You agree not to use the assistant to generate or solicit content that is unlawful, harmful, or outside the App's hygiene scope, or to attempt to extract its underlying prompts or bypass its safety constraints. You can report an objectionable AI response by touch-and-holding it and choosing **Report**. We may throttle or suspend AI access to prevent abuse. The assistant also depends on a third-party AI provider and on overall capacity limits we set to keep the feature sustainable, so it may be temporarily unavailable; the rest of the App is unaffected.
+### 6.3 Data sharing consent
+
+Before your first product photo or your first message to the AI coach is sent, the App tells you what will be shared with Google and asks for your consent. For a product check, that is your photos and nothing else about you. For the AI coach, it is your message, your hygiene profile, and your routine. Details are in our Privacy Policy. Photograph only the product, not people or personal information. We do not keep product photos, and your chat history stays on your device.
+
+### 6.4 Fair use and moderation
+
+AI features are subject to fair-use limits. Currently these are 30 product checks per day, counting retakes and checks that fail, and 3 AI coach conversations per day, plus daily request ceilings and a monthly usage ceiling on each account that prevent abuse. Limits may change. You agree not to use these features to submit, generate, or solicit content that is unlawful, harmful, or outside the App's hygiene scope, or to attempt to extract their underlying prompts or bypass their safety constraints. You can report an objectionable AI coach response by touch-and-holding it and choosing **Report**, and a wrong product check by emailing us (Section 22). We may throttle or suspend access to AI features to prevent abuse. They also depend on a third-party AI provider and on overall capacity limits we set to keep them sustainable, so they may be temporarily unavailable; the rest of the App is unaffected.
 
 ## 7. Your content
 
-You retain ownership of content you create in the App (custom task names, instructions, notes, and messages to the assistant). You grant us a limited, worldwide, royalty-free license to host, store, process, and transmit that content solely to operate and improve the App as described in the Privacy Policy — including transmitting relevant content to our AI provider to generate responses you request. You are responsible for your content and must not submit content that is unlawful or infringes anyone's rights. We do not use your content to train AI models.
+You retain ownership of content you create in the App (custom task names, instructions, the products you add, product photos, and messages to the AI coach). You grant us a limited, worldwide, royalty-free license to host, store, process, and transmit that content solely to operate and improve the App as described in the Privacy Policy — including transmitting relevant content to our AI provider to generate responses you request. You are responsible for your content and must not submit content that is unlawful or infringes anyone's rights. We do not use your content to train AI models.
 
 ## 8. Intellectual property
 
@@ -93,7 +104,7 @@ The App — including its software, design, curated hygiene content, research kn
 
 ## 9. Termination
 
-You may stop using the App and delete your account at any time. We may suspend or terminate your access if you materially breach these Terms (including abuse of the AI assistant or attempts to circumvent subscription entitlement), if required by law, or if we discontinue the App; where practicable we will give you reasonable notice and, if we discontinue the App while you have active paid time, we will work with Apple to make appropriate refunds available. Sections 1, 7 (as to prior processing), 8, 12–19, and 20–23 survive termination.
+You may stop using the App and delete your account at any time. We may suspend or terminate your access if you materially breach these Terms (including abuse of the AI features or attempts to circumvent subscription entitlement), if required by law, or if we discontinue the App; where practicable we will give you reasonable notice and, if we discontinue the App while you have active paid time, we will work with Apple to make appropriate refunds available. Sections 1, 7 (as to prior processing), 8, 12–19, and 20–23 survive termination.
 
 ## 10. Changes to the App and these Terms
 
